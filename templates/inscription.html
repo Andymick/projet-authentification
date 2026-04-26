@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+</head>
+<body>
+    <h1>Inscription</h1>
+    <form action="/inscription" method="POST">
+
+        <label>Email :</label>
+        <input type="email" name="email" placeholder="example@gmail.com" required>
+        <br>{% if erreur %}
+        <p style="color: red;">{{ erreur }}</p>
+        {% endif %}<br>
+
+        <label>Mot de pass :</label>
+        <input type="password" name="password" placeholder="Votre mot de passe " required>
+        <br><br>
+
+        <button type="submit">S'inscrire</button>
+
+
+    </form>
+    <p>Déjà un compte ? <a href="/connexion">Se connecter</a></p>
+</body>
+</html>

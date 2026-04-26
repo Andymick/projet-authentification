@@ -1,0 +1,9 @@
+# Base de données → ne pas envoyer sur GitHub
+database.db
+
+# Fichiers Python inutiles
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+venv/

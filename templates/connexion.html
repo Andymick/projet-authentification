@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>connexion</h1>
+
+
+    <form action="/connexion" method="POST">
+
+        <label>Email :</label>
+        <input type="email" name="email" placeholder="example@gmail.com" required>
+        <br><br>
+
+        <label>Mot de passe :</label>
+        <input type="password" name="password" placeholder="Votre mot de passe" required>
+        <br><br>
+
+        <button type="submit">Se connecter</button>
+    </form>
+    <p>Pas encore de compte ? <a href="/inscription">S'inscrire</a></p>
+</body>
+</html>
